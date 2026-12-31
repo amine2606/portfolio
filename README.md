@@ -2,7 +2,7 @@
 
 Personal portfolio website showcasing my web development projects, built from scratch with HTML and CSS.
 
-🔗 **Live site:** [amine2606.github.io/portfolio](https://amine2606.github.io/portfolio) *(update this link once GitHub Pages is live)*
+🔗 **Live site:** [amine2606.github.io/portfolio](https://amine2606.github.io/portfolio)
 
 ## About
 
@@ -16,7 +16,7 @@ I'm a Computer Science student at the Technical University of Munich (TUM), buil
 ## Features
 
 - Responsive design that adapts to desktop, tablet, and mobile
-- Clean, organized structure with an images folder for assets
+- Clean, organized structure
 
 ## Contact
 
